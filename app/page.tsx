@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { useEffect, useRef } from "react"
-
+import Header from "@/components/Header"
 export default function DereinneHomepage() {
   const heroRef = useRef<HTMLElement>(null)
 
@@ -36,6 +36,7 @@ export default function DereinneHomepage() {
   return (
     <div className="bg-background">
       {/* Hero Section */}
+      <Header />
       <section ref={heroRef} className="bg-primary py-20 px-4 min-h-screen flex items-center justify-center">
         <div className="container mx-auto text-center">
           <Badge className="mb-6 bg-accent text-white">Influencer Marketing Company</Badge>

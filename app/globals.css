@@ -11,7 +11,7 @@
   --popover: oklch(0.97 0.05 110);
   --popover-foreground: oklch(0.15 0 0);
   --primary: #20130d;
-  --primary-foreground: oklch(0.15 0 0); /* Dark text on lemon green */
+  --primary-foreground: #ffffff; /* White text */
   --secondary: #7bba91;
   --secondary-foreground: oklch(0.15 0 0);
   --muted: oklch(0.92 0.08 110); /* Muted lemon green with more saturation */
