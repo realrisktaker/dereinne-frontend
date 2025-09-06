@@ -36,8 +36,8 @@ export default function DereinneHomepage() {
   return (
     <div className="bg-background">
       {/* Hero Section */}
-  <Header />
-  <section ref={heroRef} className="hero-background bg-primary py-20 px-4 min-h-screen flex items-center justify-center">
+      <Header />
+      <section ref={heroRef} className="hero-background bg-primary py-20 px-4 min-h-screen flex items-center justify-center">
         <div className="container mx-auto text-center">
           <Badge className="mb-6 bg-accent text-white">Influencer Marketing Company</Badge>
           <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 text-balance">
