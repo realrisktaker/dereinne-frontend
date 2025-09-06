@@ -149,3 +149,54 @@
   opacity: 0;
   transform: translateY(20px);
 }
+
+/* Site background: simple dotted texture provided by user */
+.site-background {
+  /* Use an RGBA base so only the background is semi-opaque, not the children */
+  background-color: rgba(32, 19, 13, 0.8); /* #20130d with 0.8 alpha */
+  position: relative;
+  overflow: hidden;
+}
+
+/* Dot pattern lives in a behind-the-scenes pseudo element so children stay fully opaque */
+.site-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  /* stronger dot color and slight opacity so pattern is visible but not overpowering */
+  background-image: radial-gradient(circle, rgba(123,186,145,0.95) 2px, transparent 2px);
+  background-size: 10px 10px;
+  opacity: 0.18; /* increase to make dots visible; lower to make more subtle */
+}
+
+/* Ensure page content sits above the dot layer */
+.site-background > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Hero-specific background using the user's exact settings but kept in a pseudo-element
+   so children don't inherit opacity */
+.hero-background {
+  background-color: #20130d;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-background::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image: radial-gradient(#7bba91 1px, #20130d 0.5px);
+  background-size: 10px 10px;
+  opacity: 0.4; /* matches user alpha for base; pattern sits on top of base */
+}
+
+.hero-background > * {
+  position: relative;
+  z-index: 1;
+}
