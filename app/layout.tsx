@@ -4,6 +4,7 @@ import { GeistSans } from "geist/font/sans"
 import { GeistMono } from "geist/font/mono"
 import { Analytics } from "@vercel/analytics/next"
 import { Suspense } from "react"
+import Header from "@/components/Header"
 import "./globals.css"
 
 export const metadata: Metadata = {
@@ -31,8 +32,6 @@ export const metadata: Metadata = {
     description: "We source, brief and book UGC creators, nano to major influencers for fast, tactical content.",
     creator: "@dereinne",
   },
-  viewport: "width=device-width, initial-scale=1",
-  themeColor: "#c4f82a",
   category: "Marketing",
     generator: 'v0.app'
 }
@@ -45,6 +44,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable}`}>
+        <Header />
         <Suspense fallback={null}>{children}</Suspense>
         <Analytics />
       </body>

@@ -4,20 +4,19 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Updated all colors to use only lemon green variations, removing any gold tones */
   --background: oklch(0.97 0.05 110); /* Light lemon green background */
   --foreground: oklch(0.15 0 0); /* Dark text for contrast */
   --card: oklch(0.98 0.03 110); /* Very light lemon green cards */
   --card-foreground: oklch(0.15 0 0);
   --popover: oklch(0.97 0.05 110);
   --popover-foreground: oklch(0.15 0 0);
-  --primary: oklch(0.85 0.18 110); /* Vibrant lemon green primary */
+  --primary: #20130d;
   --primary-foreground: oklch(0.15 0 0); /* Dark text on lemon green */
-  --secondary: oklch(0.75 0.15 115); /* Darker lemon green secondary */
+  --secondary: #7bba91;
   --secondary-foreground: oklch(0.15 0 0);
   --muted: oklch(0.92 0.08 110); /* Muted lemon green with more saturation */
   --muted-foreground: oklch(0.45 0 0);
-  --accent: oklch(0.65 0.18 120); /* Darker lemon green accent */
+  --accent: #91019f;
   --accent-foreground: oklch(0.98 0.03 110);
   --destructive: oklch(0.577 0.245 27.325);
   --destructive-foreground: oklch(0.985 0 0);
