@@ -115,8 +115,7 @@ export default function DereinneHomepage() {
       <header className="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60 sticky top-0 z-50">
         <div className="container mx-auto px-4 py-4 flex items-center justify-between">
           <div className="flex items-center space-x-2">
-            <div className="text-2xl font-bold text-foreground">Dereinne®</div>
-            <div className="text-sm text-muted-foreground">/dey-reign/</div>
+            <img src="/dereinne-logo-full.svg" alt="Dereinne Logo" className="h-12 w-auto" />
           </div>
           <nav className="hidden md:flex items-center space-x-8">
             <a href="#services" className="text-foreground hover:text-primary transition-colors">
@@ -462,7 +461,10 @@ export default function DereinneHomepage() {
               </div>
             </div>
             <div className="text-right">
-              <div className="text-sm opacity-80">Dereinne®. Influencer marketing done well.</div>
+              <div className="flex items-center justify-end space-x-2 mb-2">
+                <img src="/dereinne-logo-icon.svg" alt="Dereinne Icon" className="h-6 w-6" />
+                <div className="text-sm opacity-80">Dereinne®. Influencer marketing done well.</div>
+              </div>
             </div>
           </div>
         </div>
