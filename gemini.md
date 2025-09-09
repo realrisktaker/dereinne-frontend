@@ -13,3 +13,7 @@
 ### Development Server
 
 - Do not run the development server, as it is already running in a separate terminal.
+
+### Animations
+
+- Use GSAP for all animations.

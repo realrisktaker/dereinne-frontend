@@ -3,9 +3,43 @@
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
 import { useEffect, useRef, useState } from "react"
+import { HoverEffect } from "@/components/ui/card-hover";
 import Header from "@/components/Header"
 export default function DereinneHomepage() {
   const heroRef = useRef<HTMLElement>(null)
+
+  const projects = [
+    {
+      title: "Influencer Marketing",
+      description: "We connect your brand with the right influencers to create authentic and engaging campaigns that resonate with your target audience.",
+      link: "#"
+    },
+    {
+      title: "UGC Campaigns",
+      description: "Harness the power of user-generated content to build trust and social proof. We manage UGC campaigns from start to finish.",
+      link: "#"
+    },
+    {
+      title: "Product Seeding",
+      description: "Get your products into the hands of relevant creators and influencers to generate organic buzz and reviews.",
+      link: "#"
+    },
+    {
+      title: "Social Media Management",
+      description: "We manage your social media channels to grow your audience, increase engagement, and drive conversions.",
+      link: "#"
+    },
+    {
+      title: "Content Creation",
+      description: "Our network of creators can produce high-quality content for your brand, from photos and videos to blog posts and articles.",
+      link: "#"
+    },
+    {
+      title: "Brand Strategy",
+      description: "We help you develop a comprehensive brand strategy that aligns with your business goals and resonates with your target audience.",
+      link: "#"
+    }
+  ];
 
   useEffect(() => {
     const loadGSAP = async () => {
@@ -39,7 +73,7 @@ export default function DereinneHomepage() {
       <Header />
       <section ref={heroRef} className="hero-background bg-primary py-20 px-4 min-h-screen flex items-center justify-center">
         <div className="container mx-auto text-center">
-          <Badge className="mb-6 bg-accent text-white">Influencer Marketing Company</Badge>
+          
 
           <h1 className="text-4xl md:text-6xl font-bold text-white mb-6 text-balance">Nurture Influence.</h1>
 
@@ -63,6 +97,12 @@ export default function DereinneHomepage() {
 
             <p className="text-sm font-bold mt-4" style={{ color: "var(--accent)" }}>Become one of our earliest believers</p>
           </div>
+        </div>
+      </section>
+      <section className="hero-background bg-primary py-10 px-4">
+        <div className="container mx-auto">
+          <h2 className="text-3xl md:text-4xl font-bold text-center mb-8 text-white">Our Services</h2>
+          <HoverEffect items={projects} />
         </div>
       </section>
     </div>

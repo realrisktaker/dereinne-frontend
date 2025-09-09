@@ -11,7 +11,7 @@ const Header = () => {
             className="h-12 md:h-14 w-auto"
           />
         </div>
-        <nav className="flex items-center justify-center space-x-16">
+        <nav className="flex items-center justify-end space-x-4 md:space-x-16">
           <a href="#contact" className="hover:text-primary transition-colors">
             Contact Us
           </a>
