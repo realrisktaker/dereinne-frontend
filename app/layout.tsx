@@ -8,6 +8,9 @@ import "@/styles/globals.css";
 export const metadata: Metadata = {
   title: 'Dereinne - Influencer Marketing Specialist',
   description: 'We are an Influencer Marketing Company, Built for brand owners who see influence as more than hype. Dereinne helps you nurture long-term value for your products using creators and influencers.',
+  verification: {
+    google: '9xH-1GIfTM7Y9nJFLbRbL-O4dTA81SsBME0AgWoC0yM',
+  },
 }
 
 export default function RootLayout({
@@ -16,7 +19,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
+    <html lang="en"><meta name="google-site-verification" content="9xH-1GIfTM7Y9nJFLbRbL-O4dTA81SsBME0AgWoC0yM" />
       <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable}`}>
         <Script async src="https://tally.so/widgets/embed.js" />
         {children}
