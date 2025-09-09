@@ -12,10 +12,10 @@ const Header = () => {
           />
         </div>
         <nav className="flex items-center justify-end space-x-4 md:space-x-16">
-          <a href="#contact" className="hover:text-primary transition-colors">
+          <a href="mailto:meet@dereinne.com" className="hover:text-primary transition-colors">
             Contact Us
           </a>
-          <a href="#blog" className="hover:text-primary transition-colors">
+          <a href="/blog" className="hover:text-primary transition-colors">
             Blog
           </a>
         </nav>
