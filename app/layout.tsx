@@ -7,7 +7,7 @@ import "@/styles/globals.css";
 
 export const metadata: Metadata = {
   title: 'Dereinne - Influencer Marketing Specialist',
-  description: 'Influencer Marketing Company',
+  description: 'We are an Influencer Marketing Company, Built for brand owners who see influence as more than hype. Dereinne helps you nurture long-term value for your products using creators and influencers.',
 }
 
 export default function RootLayout({
