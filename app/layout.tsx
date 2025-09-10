@@ -19,7 +19,12 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en"><meta name="google-site-verification" content="9xH-1GIfTM7Y9nJFLbRbL-O4dTA81SsBME0AgWoC0yM" />
+    <html lang="en">
+      <head>
+        <link rel="icon" href="/favicon.svg" />
+      </head>
+      <meta name="google-site-verification" content="9xH-1GIfTM7Y9nJFLbRbL-O4dTA81SsBME0AgWoC0yM" />
+
       <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable}`}>
         <Script async src="https://tally.so/widgets/embed.js" />
         {children}
