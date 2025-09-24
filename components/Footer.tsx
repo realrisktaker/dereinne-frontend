@@ -4,7 +4,7 @@ import { FaInstagram, FaLinkedin, FaTiktok, FaTwitter } from 'react-icons/fa';
 
 export default function Footer() {
   return (
-    <footer className="bg-gray-900 text-white">
+    <footer className="bg-primary text-white">
       <div className="container mx-auto px-4 py-12">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           <div className="space-y-4">
@@ -26,16 +26,16 @@ export default function Footer() {
             <h3 className="font-bold mb-4">Socials</h3>
             <div className="flex space-x-4">
               <a href="https://www.instagram.com/meetdereinne" target="_blank" rel="noopener noreferrer">
-                <FaInstagram className="h-6 w-6 text-white hover:text-gray-400" />
+                <FaInstagram className="h-6 w-6 text-white hover:text-secondary" />
               </a>
               <a href="https://www.linkedin.com/company/meetdereinne" target="_blank" rel="noopener noreferrer">
-                <FaLinkedin className="h-6 w-6 text-white hover:text-gray-400" />
+                <FaLinkedin className="h-6 w-6 text-white hover:text-secondary" />
               </a>
               <a href="https://www.tiktok.com/@meetdereinne" target="_blank" rel="noopener noreferrer">
-                <FaTiktok className="h-6 w-6 text-white hover:text-gray-400" />
+                <FaTiktok className="h-6 w-6 text-white hover:text-secondary" />
               </a>
               <a href="https://twitter.com/meetdereinne" target="_blank" rel="noopener noreferrer">
-                <FaTwitter className="h-6 w-6 text-white hover:text-gray-400" />
+                <FaTwitter className="h-6 w-6 text-white hover:text-secondary" />
               </a>
             </div>
           </div>
