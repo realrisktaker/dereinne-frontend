@@ -200,6 +200,18 @@ export default function LandingPage() {
             </div>
           </div>
         </section>
+
+        <section className="bg-gray-100 py-20">
+          <div className="container mx-auto px-4 text-center">
+            <h2 className="text-3xl font-bold md:text-5xl">
+              Ready to build a brand you love with us?
+            </h2>
+            <Button size="lgx" className="mt-8 bg-secondary text-primary hover:bg-secondary/90">
+              <img src="/dereinne-logo-inner.svg" alt="Dereinne Logo" className="h-10 w-10 transform scale-200 -mt-3" />
+              Contact sales
+            </Button>
+          </div>
+        </section>
       </main>
       <Footer />
     </div>
