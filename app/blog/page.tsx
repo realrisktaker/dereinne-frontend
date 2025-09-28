@@ -2,51 +2,19 @@ import React from 'react';
 
 const BlogUnderConstruction = () => {
   return (
-    <div
-      style={{
-        backgroundColor: '#20130d', // Primary Color
-        color: '#7bba91', // Secondary Color for text
-        minHeight: '100vh',
-        display: 'flex',
-        flexDirection: 'column',
-        alignItems: 'center',
-        justifyContent: 'center',
-        textAlign: 'center',
-        padding: '20px',
-      }}
-    >
+    <div className="bg-primary text-secondary min-h-screen flex flex-col items-center justify-center text-center p-5">
       <img
         src="/dereinne-logo-simple.svg" // Assuming this logo exists and is suitable
         alt="Dereinne Logo"
-        style={{
-          height: '100px',
-          marginBottom: '30px',
-        }}
+        className="h-24 mb-8"
       />
-      <h1
-        style={{
-          fontSize: '3em',
-          marginBottom: '20px',
-          fontWeight: 'bold',
-        }}
-      >
+      <h1 className="text-5xl font-bold mb-5">
         Blog Under Construction
       </h1>
-      <p
-        style={{
-          fontSize: '1.2em',
-          maxWidth: '600px',
-          lineHeight: '1.5',
-        }}
-      >
+      <p className="text-lg max-w-2xl leading-relaxed">
         We're working hard to bring you exciting content. Please check back soon!
       </p>
-      <p
-        style={{
-          fontSize: '1em',
-          marginTop: '30px',
-        }}
-      >
+      <p className="text-base mt-8">
         In the meantime, feel free to explore the rest of our site.
       </p>
     </div>

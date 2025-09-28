@@ -1,9 +1,13 @@
 import type { Metadata } from 'next'
-import { GeistSans } from 'geist/font/sans'
-import { GeistMono } from 'geist/font/mono'
+import { IBM_Plex_Sans_Devanagari } from 'next/font/google';
 import { Analytics } from '@vercel/analytics/next'
 import Script from 'next/script';
 import "@/styles/globals.css";
+
+const ibmPlexSansDevanagari = IBM_Plex_Sans_Devanagari({
+  subsets: ['devanagari'],
+  weight: ['400', '700'],
+});
 
 export const metadata: Metadata = {
   title: 'Dereinne - Influencer Marketing Specialist',
@@ -19,13 +23,13 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={ibmPlexSansDevanagari.className}>
       <head>
         <link rel="icon" href="/favicon.svg" />
       </head>
       <meta name="google-site-verification" content="9xH-1GIfTM7Y9nJFLbRbL-O4dTA81SsBME0AgWoC0yM" />
 
-      <body className={`font-sans ${GeistSans.variable} ${GeistMono.variable}`}>
+      <body>
         <Script async src="https://tally.so/widgets/embed.js" />
         {children}
         <Analytics />

@@ -12,6 +12,9 @@ const config = {
         secondary: '#7bba91',
         tertiary: '#91019f',
       },
+      fontFamily: {
+        sans: ['var(--font-ibm-plex-sans-devanagari)', 'sans-serif'],
+      },
       backgroundImage: {
         'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
         'gradient-conic':
