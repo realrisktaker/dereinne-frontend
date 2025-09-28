@@ -37,22 +37,22 @@ export default function Footer() {
             <h3 className="text-lg font-semibold">Quick Links</h3>
             <ul className="mt-4 space-y-3 text-sm text-[rgba(230,230,230,0.85)]">
               <li>
-                <Link href="/about" className="hover:text-secondary">About Us</Link>
+                <Link href="/about" className="hover:text-secondary cursor-pointer">About Us</Link>
               </li>
               <li>
-                <Link href="/services" className="hover:text-secondary">Services</Link>
+                <Link href="/services" className="hover:text-secondary cursor-pointer">Services</Link>
               </li>
               <li>
-                <Link href="/case-studies" className="hover:text-secondary">Case Studies</Link>
+                <Link href="/case-studies" className="hover:text-secondary cursor-pointer">Case Studies</Link>
               </li>
               <li>
-                <Link href="/careers" className="hover:text-secondary">Careers</Link>
+                <Link href="/careers" className="hover:text-secondary cursor-pointer">Careers</Link>
               </li>
               <li>
-                <Link href="/blog" className="hover:text-secondary">Blog</Link>
+                <Link href="/blog" className="hover:text-secondary cursor-pointer">Blog</Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-secondary">Contact</Link>
+                <Link href="/contact" className="hover:text-secondary cursor-pointer">Contact</Link>
               </li>
             </ul>
           </div>
@@ -61,16 +61,16 @@ export default function Footer() {
             <h3 className="text-lg font-semibold">Legal & Policies</h3>
             <ul className="mt-4 space-y-3 text-sm text-[rgba(230,230,230,0.85)]">
               <li>
-                <Link href="/privacy" className="hover:text-secondary">Privacy Policy</Link>
+                <Link href="/privacy" className="hover:text-secondary cursor-pointer">Privacy Policy</Link>
               </li>
               <li>
-                <Link href="/terms" className="hover:text-secondary">Terms of Service</Link>
+                <Link href="/terms" className="hover:text-secondary cursor-pointer">Terms of Service</Link>
               </li>
               <li>
-                <Link href="/regulatory" className="hover:text-secondary">Regulatory Compliance</Link>
+                <Link href="/regulatory" className="hover:text-secondary cursor-pointer">Regulatory Compliance</Link>
               </li>
               <li>
-                <Link href="/cookies" className="hover:text-secondary">Cookies Policy</Link>
+                <Link href="/cookies" className="hover:text-secondary cursor-pointer">Cookies Policy</Link>
               </li>
             </ul>
           </div>
