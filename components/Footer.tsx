@@ -14,9 +14,7 @@ export default function Footer() {
             </div>
 
             <p className="text-sm text-[rgba(230,230,230,0.9)] max-w-[52ch]">
-              At Dereinne®, the difference is always in the execution. Superior execution isn't just our promise—it's our
-              standard. From creator partnerships to content delivery, every detail is handled with precision, urgency,
-              and impact.
+              Our one promise is superior execution. You will experience it from when you interact with us down to campaign delivery. This is the reason we exist: To do things others won’t do for your brand.
             </p>
 
             <h4 className="mt-3 font-semibold">Compliance</h4>

@@ -208,3 +208,57 @@
   position: relative;
   z-index: 1;
 }
+
+/* Polka dot background pattern */
+.polka-dot-bg {
+  position: relative;
+  overflow: hidden;
+}
+
+.polka-dot-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 0;
+  /* Create subtle polka dot pattern */
+  background-image: 
+    radial-gradient(#7bba91 1px, transparent 1px);
+  background-size: 30px 30px;
+  opacity: 0.3;
+}
+
+.polka-dot-bg > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Braille pattern background */
+.braille-bg {
+  position: relative;
+  overflow: hidden;
+}
+
+.braille-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 0;
+  /* Create subtle braille pattern */
+  background-image: 
+    linear-gradient(rgba(123, 186, 145, 0.2) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(123, 186, 145, 0.2) 1px, transparent 1px);
+  background-size: 40px 60px;
+}
+
+.braille-bg > * {
+  position: relative;
+  z-index: 1;
+}
