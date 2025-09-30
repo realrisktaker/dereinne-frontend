@@ -84,7 +84,6 @@ export default function LandingPage() {
               their platform or yours.
             </p>
             <Button size="lgx" className="mt-8 bg-secondary text-primary hover:bg-secondary/90">
-              <img src="/dereinne-logo-inner.svg" alt="Dereinne Logo" className="h-10 w-10 transform scale-200 -mt-3" />
               Contact sales
             </Button>
           </div>
@@ -136,7 +135,6 @@ export default function LandingPage() {
                       </CardContent>
                       <CardFooter className="p-0 mt-auto pt-4">
                         <Button className="bg-secondary text-primary hover:bg-secondary/90">
-                          <img src="/dereinne-logo-inner.svg" alt="Dereinne Logo" className="h-9 w-9 transform scale-200 -mt-3" />
                           {service.cta}
                         </Button>
                       </CardFooter>
@@ -207,7 +205,6 @@ export default function LandingPage() {
               Ready to build a brand you love with us?
             </h2>
             <Button size="lgx" className="mt-8 bg-secondary text-primary hover:bg-secondary/90">
-              <img src="/dereinne-logo-inner.svg" alt="Dereinne Logo" className="h-10 w-10 transform scale-200 -mt-3" />
               Contact sales
             </Button>
           </div>
