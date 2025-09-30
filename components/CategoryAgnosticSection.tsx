@@ -99,13 +99,13 @@ const CategoryAgnosticSection = () => {
   );
 
   return (
-    <section ref={sectionRef} className="animate-section bg-secondary/5 h-screen polka-dot-bg flex items-center">
+    <section ref={sectionRef} className="animate-section bg-secondary/5 min-h-screen polka-dot-bg flex items-center py-16 md:py-24">
       <div className="container mx-auto px-4">
         <h2 ref={titleRef} className="text-3xl md:text-4xl font-bold text-center mb-6 text-primary">
           We are category-agnostic
         </h2>
         <p ref={subtitleRef} className="text-xl text-center mb-16 text-muted-foreground">Industries we serve:</p>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-primary h-full">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 text-primary">
           <ul ref={(el) => (listRefs.current[0] = el)} className="space-y-4">
             <li className="industry-item py-2 px-4 bg-white rounded-lg shadow-sm">Food and beverages</li>
             <li className="industry-item py-2 px-4 bg-white rounded-lg shadow-sm">FMCG (Fast-Moving Consumer Goods)</li>

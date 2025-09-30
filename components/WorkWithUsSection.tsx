@@ -72,9 +72,9 @@ const WorkWithUsSection = () => {
   );
 
   return (
-    <section ref={sectionRef} className="animate-section bg-white h-screen braille-bg flex items-center">
+    <section ref={sectionRef} className="animate-section bg-white min-h-screen braille-bg flex items-center">
       <div className="container mx-auto px-4">
-        <div className="h-full flex flex-col justify-center items-center">
+        <div className="flex flex-col justify-center items-center">
           <h2 ref={titleRef} className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6 text-center">
             {titleText}
             <span className="ml-1 inline-block w-0.5 h-8 bg-primary animate-pulse"></span>

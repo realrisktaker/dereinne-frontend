@@ -2,7 +2,7 @@ import { Button } from "./ui/button";
 
 const HeroSection = () => {
   return (
-    <section className="bg-primary text-white h-screen flex items-center">
+    <section className="hexagon-bg text-primary min-h-screen flex items-center">
       <div className="container mx-auto px-4 py-16 text-center">
         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
           We are a social-first advertising agency

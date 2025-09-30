@@ -76,7 +76,7 @@ const CreatorMarketingSection = () => {
   );
 
   return (
-    <section ref={sectionRef} className="animate-section bg-secondary/5 h-screen flex items-center">
+    <section ref={sectionRef} className="animate-section bg-secondary/5 min-h-screen flex items-center">
       <div className="container mx-auto px-4 text-center">
         <h2 ref={titleRef} className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8 text-primary">
           Creator marketing is what we know how to do best

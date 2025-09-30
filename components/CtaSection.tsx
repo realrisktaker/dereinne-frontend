@@ -98,7 +98,7 @@ const CtaSection = () => {
   );
 
   return (
-    <section ref={sectionRef} className="animate-section bg-primary text-white h-screen flex items-center">
+    <section ref={sectionRef} className="animate-section bg-primary text-white min-h-screen flex items-center">
       <div className="container mx-auto px-4 text-center">
         <h2 ref={titleRef} className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8">
           Ready to build brand love with us?

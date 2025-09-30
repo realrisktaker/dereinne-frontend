@@ -76,7 +76,7 @@ const IntelligentMarketingSection = () => {
   );
 
   return (
-    <section ref={sectionRef} className="animate-section bg-white text-primary h-screen flex items-center polka-dot-bg">
+    <section ref={sectionRef} className="animate-section bg-white text-primary min-h-screen flex items-center polka-dot-bg">
       <div className="container mx-auto px-4 text-center">
         <h2 ref={titleRef} className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8">
           Intelligent creator marketing made for an era of artificial intelligence

@@ -17,12 +17,6 @@ export default function Footer() {
               Our one promise is superior execution. You will experience it from when you interact with us down to campaign delivery. This is the reason we exist: To do things others won’t do for your brand.
             </p>
 
-            <h4 className="mt-3 font-semibold">Compliance</h4>
-            <p className="text-sm text-[rgba(230,230,230,0.65)] max-w-[64ch]">
-              We stay ahead of industry regulations so you don't have to. Dereinne® ensures every campaign complies with
-              advertising, influencer, and data protection laws—giving you peace of mind while we focus on performance.
-            </p>
-
             <div className="flex items-center gap-6 mt-4 text-sm text-[rgba(230,230,230,0.85)] mb-4 font-semibold">
               <a href="https://www.instagram.com/meetdereinne" target="_blank" rel="noopener noreferrer" className="hover:text-secondary cursor-pointer">Instagram</a>
               <a href="https://www.linkedin.com/company/meetdereinne" target="_blank" rel="noopener noreferrer" className="hover:text-secondary cursor-pointer">LinkedIn</a>
