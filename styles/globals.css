@@ -27,8 +27,8 @@
   --destructive-foreground: oklch(0.985 0 0);
   --border: oklch(0.88 0.08 110);
   --input: oklch(0.95 0.04 110);
-  --ring: oklch(0.85 0.18 110 / 0.5);
-  --chart-1: oklch(0.85 0.18 110);
+  --ring: oklch(0.8 0.18 110 / 0.5);
+  --chart-1: oklch(0.8 0.18 110);
   --chart-2: oklch(0.75 0.15 115);
   --chart-3: oklch(0.65 0.18 120);
   --chart-4: oklch(0.92 0.08 110);
@@ -36,12 +36,12 @@
   --radius: 0.625rem;
   --sidebar: oklch(0.97 0.05 110);
   --sidebar-foreground: oklch(0.15 0 0);
-  --sidebar-primary: oklch(0.85 0.18 110);
+  --sidebar-primary: oklch(0.8 0.18 110);
   --sidebar-primary-foreground: oklch(0.15 0 0);
   --sidebar-accent: oklch(0.75 0.15 115);
   --sidebar-accent-foreground: oklch(0.15 0 0);
   --sidebar-border: oklch(0.88 0.08 110);
-  --sidebar-ring: oklch(0.85 0.18 110 / 0.5);
+  --sidebar-ring: oklch(0.8 0.18 110 / 0.5);
 }
 
 .dark {
@@ -51,7 +51,7 @@
   --card-foreground: oklch(0.985 0 0);
   --popover: oklch(0.145 0 0);
   --popover-foreground: oklch(0.985 0 0);
-  --primary: oklch(0.85 0.18 110);
+  --primary: oklch(0.8 0.18 110);
   --primary-foreground: oklch(0.15 0 0);
   --secondary: oklch(0.75 0.15 115);
   --secondary-foreground: oklch(0.985 0 0);
@@ -64,14 +64,14 @@
   --border: oklch(0.269 0 0);
   --input: oklch(0.269 0 0);
   --ring: oklch(0.439 0 0);
-  --chart-1: oklch(0.85 0.18 110);
+  --chart-1: oklch(0.8 0.18 110);
   --chart-2: oklch(0.75 0.15 115);
   --chart-3: oklch(0.65 0.18 120);
   --chart-4: oklch(0.92 0.08 110);
   --chart-5: oklch(0.55 0.2 125);
   --sidebar: oklch(0.205 0 0);
   --sidebar-foreground: oklch(0.985 0 0);
-  --sidebar-primary: oklch(0.85 0.18 110);
+  --sidebar-primary: oklch(0.8 0.18 110);
   --sidebar-primary-foreground: oklch(0.985 0 0);
   --sidebar-accent: oklch(0.75 0.15 115);
   --sidebar-accent-foreground: oklch(0.985 0 0);
@@ -263,20 +263,70 @@
   z-index: 1;
 }
 
-/* Hexagon background pattern */
-.hexagon-bg {
-  --s: 82px; /* control the size*/
-  --c1: #b2b2b2;
-  --c2: #ffffff;
-  --c3: #d9d9d9;
-  
-  --_g: var(--c3) 0 120deg,#0000 0;
+/* Rough lined web background pattern */
+.rough-web-bg {
+  background-color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.rough-web-bg::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 0;
+  /* Create a web-like pattern with diagonal lines and organic elements */
   background:
-    conic-gradient(from -60deg at 50% calc(100%/3),var(--_g)),
-    conic-gradient(from 120deg at 50% calc(200%/3),var(--_g)),
-    conic-gradient(from  60deg at calc(200%/3),var(--c3) 60deg,var(--c2) 0 120deg,#0000 0),
-    conic-gradient(from 180deg at calc(100%/3),var(--c1) 60deg,var(--_g)),
-    linear-gradient(90deg,var(--c1)   calc(100%/6),var(--c2) 0 50%,
-                          var(--c1) 0 calc(500%/6),var(--c2) 0);
-  background-size: calc(1.732*var(--s)) var(--s);
+    /* Diagonal lines */
+    repeating-linear-gradient(45deg, transparent, transparent 2px, rgba(123, 186, 145, 0.05) 3px, transparent 4px),
+    /* More diagonal in opposite direction */
+    repeating-linear-gradient(-45deg, transparent, transparent 2px, rgba(123, 186, 145, 0.05) 3px, transparent 4px),
+    /* Adding a subtle noise pattern */
+    radial-gradient(
+      circle at center,
+      rgba(123, 186, 145, 0.05) 0%,
+      transparent 70%
+    );
+  background-size: 
+    60px 60px,  /* Size for diagonal lines */
+    60px 60px,  /* Size for diagonal lines */
+    200px 200px; /* Size for noise pattern */
+  opacity: 1;
+}
+
+/* Paint-like highlight effect */
+.paint-highlight {
+  display: inline-block;
+  position: relative;
+  z-index: 0;
+  padding: 0.1em 0.05em;
+  margin: -0.1em -0.05em;
+}
+
+.paint-highlight::before {
+  content: "";
+  position: absolute;
+  top: 0.1em;
+  left: -0.05em;
+  right: -0.05em;
+  bottom: -0.3em;
+  background: #7bba91;
+  z-index: -1;
+  clip-path: polygon(
+    0% 20%, 3% 15%, 7% 18%, 10% 12%, 14% 22%, 
+    18% 16%, 22% 20%, 25% 14%, 28% 23%, 32% 17%, 
+    36% 21%, 40% 15%, 44% 22%, 48% 16%, 52% 23%, 
+    56% 17%, 60% 21%, 64% 15%, 68% 22%, 72% 16%, 
+    76% 20%, 80% 13%, 84% 21%, 88% 15%, 92% 19%, 
+    96% 14%, 100% 18%, 100% 85%, 96% 82%, 92% 87%, 
+    88% 80%, 84% 86%, 80% 81%, 76% 88%, 72% 83%, 
+    68% 87%, 64% 82%, 60% 86%, 56% 81%, 52% 88%, 
+    48% 82%, 44% 87%, 40% 81%, 36% 86%, 32% 82%, 
+    28% 87%, 25% 81%, 22% 86%, 18% 82%, 14% 87%, 
+    10% 81%, 7% 86%, 3% 82%, 0% 85%
+  );
 }
