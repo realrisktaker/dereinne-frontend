@@ -98,7 +98,7 @@ const CtaSection = () => {
         }}
       />
       <div className="container mx-auto px-6 py-20 flex flex-col items-center text-center">
-        <div ref={titleRef} className="flex items-center gap-10">
+        <div ref={titleRef} className="flex flex-col items-center gap-4 md:gap-10 md:flex-row">
           {/* Arrow */}
           <div className="flex-shrink-0" aria-hidden>
             <svg

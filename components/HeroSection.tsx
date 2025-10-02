@@ -8,7 +8,8 @@ const HeroSection = () => {
       style={{ 
         backgroundImage: "url('/dereinne-hero-section-bg.jpg')", 
         backgroundSize: '120%', 
-        backgroundPosition: 'center top'
+        backgroundPosition: 'center top',
+        backgroundRepeat: 'no-repeat'
       }}
     >
     
