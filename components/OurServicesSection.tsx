@@ -10,24 +10,24 @@ import { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
-import { 
-  Zap, 
-  TrendingUp, 
-  Infinity, 
-  Gift, 
-  Users, 
-  UserCheck, 
-  Sparkles, 
-  Pencil 
+import {
+  Zap,
+  TrendingUp,
+  Infinity,
+  Gift,
+  Users,
+  UserCheck,
+  Sparkles,
+  Pencil
 } from 'lucide-react';
 
 // Register GSAP plugins
 gsap.registerPlugin(ScrollTrigger);
 
 const OurServicesSection = () => {
-  const sectionRef = useRef(null);
-  const titleRef = useRef(null);
-  const cardRefs = useRef([]);
+  const sectionRef = useRef<HTMLElement | null>(null);
+  const titleRef = useRef<HTMLElement | null>(null);
+  const cardRefs = useRef<Array<HTMLElement | null>>([]);
 
   // Services data with icons
   const services = [
@@ -148,38 +148,53 @@ const OurServicesSection = () => {
   );
 
   return (
-    <section ref={sectionRef} className="animate-section bg-white min-h-screen py-20 braille-bg">
+    <section ref={sectionRef} className="animate-section bg-[#dfe6c9] py-20">
       <div className="container mx-auto px-4">
-        <h2 ref={titleRef} className="text-3xl md:text-4xl font-bold text-center mb-16 text-primary">
+        <h2 ref={titleRef} className="text-3xl md:text-4xl font-extrabold text-center mb-8 text-gray-900">
           Our services
         </h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
-          {services.map((service, index) => {
-            const IconComponent = service.icon;
-            return (
-            <Card 
-              key={index} 
-              ref={(el) => (cardRefs.current[index] = el)}
-              className="service-card flex flex-col h-full border-0 shadow-lg hover:shadow-xl transition-shadow duration-300"
-            >
-              <div className="p-6 flex flex-col flex-grow">
-                <CardHeader className="p-0 pb-4">
-                  <div className="flex items-center gap-3 mb-2">
-                    <IconComponent className="w-6 h-6 text-secondary" />
-                    <CardTitle className="text-xl font-bold text-primary">{service.title}</CardTitle>
+
+        {/* soft rounded panel that holds the cards */}
+        <div className="rounded-2xl bg-[#f6f7f5] p-6 md:p-10 shadow-md">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {services.slice(0, 4).map((service, index) => {
+              const IconComponent = service.icon;
+              return (
+                <Card
+                  key={index}
+                  ref={(el) => (cardRefs.current[index] = el)}
+                  className={`flex flex-col h-full rounded-2xl transition-shadow duration-300 overflow-hidden ${index === 1
+                      ? "bg-[#d4f03a] text-black shadow-2xl"
+                      : "bg-white shadow-md hover:shadow-lg"
+                    }`}
+                >
+                  <div className="p-6 flex flex-col flex-grow">
+                    <CardHeader className="p-0 pb-4">
+                      <div className="flex items-start gap-4">
+                        <div className={`w-10 h-10 rounded-md flex items-center justify-center ${index === 1 ? 'bg-white/95' : 'bg-gray-100'}`}>
+                          <IconComponent className={`w-5 h-5 ${index === 1 ? 'text-gray-900' : 'text-gray-500'}`} />
+                        </div>
+                        <CardTitle className="text-lg font-bold text-gray-900">{service.title}</CardTitle>
+                      </div>
+                    </CardHeader>
+                    <CardContent className="p-0 flex-grow mt-4">
+                      <p className="text-gray-700">{service.body}</p>
+                    </CardContent>
+                    <CardFooter className="p-0 pt-6">
+                      <Button className={`${index === 1 ? 'bg-black text-yellow-300 hover:opacity-95' : 'bg-yellow-50 text-black border border-yellow-200 hover:bg-yellow-100'} w-full`}>{service.cta}</Button>
+                    </CardFooter>
                   </div>
-                </CardHeader>
-                <CardContent className="p-0 flex-grow">
-                  <p className="text-muted-foreground">{service.body}</p>
-                </CardContent>
-                <CardFooter className="p-0 pt-6">
-                  <Button className="bg-secondary text-primary hover:bg-secondary/90 w-full">
-                    {service.cta}
-                  </Button>
-                </CardFooter>
-              </div>
-            </Card>
-            )})}
+                </Card>
+              );
+            })}
+          </div>
+
+          {/* CTA for more services */}
+          <div className="mt-8 flex justify-center">
+            <Button className="px-6 py-3 rounded-full bg-black text-yellow-300 hover:opacity-95">
+              More services
+            </Button>
+          </div>
         </div>
       </div>
     </section>

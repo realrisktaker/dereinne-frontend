@@ -57,8 +57,18 @@ const Hero = () => {
   }, []);
 
   return (
-    <section className="hero-background bg-primary py-20 px-4 min-h-screen flex items-center justify-center">
-      <div className="container mx-auto text-center">
+    <section 
+      className="relative bg-cover bg-center bg-no-repeat min-h-screen flex items-center justify-center overflow-hidden"
+      style={{ 
+        backgroundImage: "url('/dereinne-hero-section-bg.jpg')", 
+        backgroundSize: 'cover', 
+        backgroundPosition: 'center'
+      }}
+    >
+      {/* Optional: Add a semi-transparent overlay for better text readability */}
+      <div className="absolute inset-0 bg-black/20 backdrop-blur-sm"></div>
+      
+      <div className="container mx-auto text-center relative z-10 px-4 py-20">
         <div ref={logoRef}>
           <img
             src="/dereinne-logo-simple.svg"
@@ -68,7 +78,7 @@ const Hero = () => {
         </div>
         <h1
           ref={headlineRef}
-          className="text-4xl md:text-6xl font-bold text-white mb-6 text-balance"
+          className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-6 text-balance"
         >
           Nurture influence
         </h1>

@@ -5,27 +5,27 @@ const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 z-50 w-full bg-secondary text-primary-foreground">
-      <div className="container mx-auto px-4 py-4 flex items-center justify-between">
+    <header className="fixed top-0 z-50 w-full bg-white/10 backdrop-blur-lg text-primary-foreground border-b border-white/20 sm:bg-white/20 sm:backdrop-blur-xl">
+      <div className="container mx-auto px-4 py-3 sm:py-4 flex items-center justify-between">
         <div className="flex items-center space-x-2">
           <img
             src="/dereinne-logo-multi.svg"
             alt="Dereinne Logo"
-            className="h-12 md:h-14 w-auto"
+            className="h-8 sm:h-10 md:h-12 lg:h-14 w-auto"
           />
         </div>
         
         {/* Desktop Navigation */}
-        <nav className="hidden md:flex items-center justify-end space-x-4 md:space-x-16">
+        <nav className="hidden sm:flex items-center justify-end space-x-2 md:space-x-8 lg:space-x-16">
           <a 
             href="mailto:meet@dereinne.com" 
-            className="hover:text-primary transition-colors"
+            className="hover:text-primary transition-colors text-sm sm:text-base"
           >
             Contact Us
           </a>
           <a 
             href="/blog" 
-            className="hover:text-primary transition-colors"
+            className="hover:text-primary transition-colors text-sm sm:text-base"
           >
             Blog
           </a>
@@ -55,7 +55,7 @@ const Header = () => {
       
       {/* Mobile Menu */}
       <div 
-        className={`fixed top-0 left-0 w-full h-full bg-secondary z-40 transition-all duration-300 ease-in-out ${
+        className={`fixed top-0 left-0 w-full h-full bg-white/90 backdrop-blur-lg z-40 transition-all duration-300 ease-in-out ${
           isMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'
         } md:hidden`}
       >
@@ -77,14 +77,14 @@ const Header = () => {
           </button>
           <a 
             href="mailto:meet@dereinne.com" 
-            className="text-2xl hover:text-primary transition-colors py-2"
+            className="text-lg sm:text-xl md:text-2xl text-primary hover:text-primary/80 transition-colors py-2"
             onClick={() => setIsMenuOpen(false)}
           >
             Contact Us
           </a>
           <a 
             href="/blog" 
-            className="text-2xl hover:text-primary transition-colors py-2"
+            className="text-lg sm:text-xl md:text-2xl text-primary hover:text-primary/80 transition-colors py-2"
             onClick={() => setIsMenuOpen(false)}
           >
             Blog

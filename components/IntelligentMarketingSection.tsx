@@ -76,14 +76,28 @@ const IntelligentMarketingSection = () => {
   );
 
   return (
-    <section ref={sectionRef} className="animate-section bg-white text-primary min-h-screen flex items-center polka-dot-bg">
-      <div className="container mx-auto px-4 text-center">
-        <h2 ref={titleRef} className="text-3xl md:text-4xl lg:text-5xl font-bold mb-8">
-          Intelligent creator marketing made for an era of artificial intelligence
-        </h2>
-        <p ref={paragraphRef} className="text-lg md:text-xl max-w-4xl mx-auto text-muted-foreground">
-          Our brand-first thinking ensures that we deliver creator or influencer campaigns that understand the nuances of your industry and that meet your specific business objectives.
-        </p>
+    <section ref={sectionRef} className="animate-section bg-white text-primary py-16 pb-40 px-4 sm:px-6 md:px-8 lg:px-16">
+      <div className="container mx-auto px-4">
+        <div className="flex flex-col lg:flex-row gap-12 items-center">
+          <div className="lg:w-1/2">
+            <h2 ref={titleRef} className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 text-left">
+              Intelligent creator marketing made for an era of <span className="text-gray-500">artificial intelligence</span>
+            </h2>
+          </div>
+          <div className="lg:w-1/2">
+            <p ref={paragraphRef} className="text-lg md:text-xl text-muted-foreground text-left">
+              Our brand-first thinking ensures that we deliver creator or influencer campaigns that understand the nuances of your industry and that meet your specific business objectives.
+            </p>
+          </div>
+        </div>
+        
+        <div className="mt-16 flex justify-center relative">
+          <img 
+            src="/intelligent-marketing-image.png" 
+            alt="Intelligent Marketing Dashboard" 
+            className="w-full max-w-2xl h-auto overflow-hidden scale-150 -z-10 -mt-24"
+          />
+        </div>
       </div>
     </section>
   );
