@@ -120,8 +120,8 @@ const CtaSection = () => {
 
             {/* Large two-line heading */}
             <h2 className="leading-none font-extrabold text-white">
-              <span className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl">Ready to build a brand</span>
-              <span className="block text-6xl sm:text-6xl md:text-7xl lg:text-8xl">you love with us</span>
+              <span className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl">Ready to build brand</span>
+              <span className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl">love with us</span>
             </h2>
           </div>
         </div>

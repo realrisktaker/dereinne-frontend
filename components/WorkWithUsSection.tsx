@@ -116,16 +116,22 @@ const WorkWithUsSection = () => {
   }, []);
 
   return (
-    <section ref={sectionRef} className="animate-section bg-white min-h-screen braille-bg flex items-center">
+    <section ref={sectionRef} className="animate-section bg-white min-h-screen flex items-center">
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
           <div className="py-12">
             <h2 ref={titleRef} className="text-3xl md:text-4xl lg:text-5xl font-bold text-primary mb-6">
               {titleText}
-              <span className="ml-1 inline-block w-0.5 h-8 bg-primary animate-pulse"></span>
+              {titleIndex < fullTitle.length && (
+                <span className="ml-1 inline-block w-0.5 h-8 bg-primary animate-pulse"></span>
+              )}
             </h2>
             <p ref={contentRef} className="text-lg md:text-xl text-muted-foreground max-w-2xl">
-              Partner with us as your agency of record and we'll manage your entire creator ecosystem, from platform strategy to talent relationships. Or bring us in project by project when you need our expertise on specific campaigns or creator activations. Either way, we're managing the complexity so you can focus on results.
+              Partner with us as your agency of
+              record or engage us project-by-
+              project. We handle the
+              complexity so you can focus on
+              results.
             </p>
             <div className="mt-8">
               <a className="inline-flex items-center px-5 py-3 rounded-full bg-emerald-800 text-white text-sm font-medium shadow" href="#contact">

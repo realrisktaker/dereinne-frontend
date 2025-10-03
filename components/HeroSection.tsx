@@ -29,7 +29,7 @@ const HeroSection = () => {
           <div className="mt-8 md:mt-6 flex justify-center">
             <Button
               asChild
-              className="bg-[#7bba91] hover:bg-[#6aa87a] text-white font-medium text-sm md:text-base px-8 py-3 rounded-lg border-2 border-white shadow-[0_2px_4px_rgba(0,0,0,0.1)] transition-all duration-300 no-underline" // Opaque border; reduced shadow intensity for screenshot's gentle lift
+              className="bg-[#7bba91]/90 hover:bg-[#6aa87a]/90 text-white font-medium text-sm md:text-base px-8 py-3 rounded-lg border-2 border-white shadow-[0_4px_8px_rgba(0,0,0,0.2)] transition-all duration-300 no-underline" // Opaque border; reduced shadow intensity for screenshot's gentle lift
             >
               <a href="#contact">Contact sales</a>
             </Button>

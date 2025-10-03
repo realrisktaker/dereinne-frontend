@@ -42,7 +42,7 @@ const Header = () => {
           >
             Contact
           </a>
-          <Button className="bg-[#7bba91] hover:bg-[#6aa87a] text-white border-2 border-white py-2 px-4 rounded-lg shadow-[0_2px_4px_rgba(0,0,0,0.1)]">
+          <Button className="bg-[#7bba91]/90 hover:bg-[#6aa87a]/90 text-white border-2 border-white py-2 px-4 rounded-lg shadow-[0_4px_8px_rgba(0,0,0,0.2)]">
             Contact sales
           </Button>
         </nav>

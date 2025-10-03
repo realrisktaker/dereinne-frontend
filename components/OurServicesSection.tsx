@@ -20,6 +20,7 @@ import {
   Sparkles,
   Pencil
 } from 'lucide-react';
+import ServiceCardCarousel from "./ServiceCardCarousel";
 
 // Register GSAP plugins
 gsap.registerPlugin(ScrollTrigger);
@@ -156,7 +157,13 @@ const OurServicesSection = () => {
 
         {/* soft rounded panel that holds the cards */}
         <div className="rounded-2xl bg-[#f6f7f5] p-6 md:p-10 shadow-md">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {/* Mobile Carousel - Only show on mobile screens */}
+          <div className="md:hidden">
+            <ServiceCardCarousel services={services.slice(0, 4)} />
+          </div>
+
+          {/* Desktop Grid - Only show on medium and larger screens */}
+          <div className="hidden md:grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {services.slice(0, 4).map((service, index) => {
               const IconComponent = service.icon;
               return (
@@ -189,11 +196,30 @@ const OurServicesSection = () => {
             })}
           </div>
 
-          {/* CTA for more services */}
-          <div className="mt-8 flex justify-center">
+          {/* More Services Button - Only show on mobile screens */}
+          <div className="md:hidden mt-8 flex justify-center">
             <Button className="px-6 py-3 rounded-full bg-black text-yellow-300 hover:opacity-95">
               More services
             </Button>
+          </div>
+
+          {/* More Services Card - Only show on medium and larger screens */}
+          <div className="hidden md:block mt-8 flex justify-center">
+            <Card className="w-full max-w-md bg-white shadow-md hover:shadow-lg rounded-2xl">
+              <div className="p-6">
+                <CardHeader className="p-0 pb-4">
+                  <CardTitle className="text-lg font-bold text-gray-900">More services</CardTitle>
+                </CardHeader>
+                <CardContent className="p-0 mt-4">
+                  <p className="text-gray-700">Explore our full range of marketing services tailored to your business needs.</p>
+                </CardContent>
+                <CardFooter className="p-0 pt-6">
+                  <Button className="w-full bg-black text-yellow-300 hover:opacity-95">
+                    View all services
+                  </Button>
+                </CardFooter>
+              </div>
+            </Card>
           </div>
         </div>
       </div>
