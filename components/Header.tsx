@@ -31,13 +31,13 @@ const Header = () => {
             About
           </a>
           <a 
-            href="#"
+            href="/blog"
             className="hover:text-green-500 transition-colors text-sm sm:text-base"
           >
             Blog
           </a>
           <a 
-            href="#"
+            href="mailto:meet@dereinne.com"
             className="hover:text-green-500 transition-colors text-sm sm:text-base"
           >
             Contact
