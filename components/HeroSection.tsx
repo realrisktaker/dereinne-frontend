@@ -1,60 +1,41 @@
-import { Button } from "./ui/button"; // Keeping the Button import, though it's unused in the new design
+import { Button } from "./ui/button";
 
 const HeroSection = () => {
   return (
-    // Set min-h-screen to ensure at least full viewport height, use the specified background image, cover the background with less zoom, and align top
     <section 
-      className="relative min-h-screen flex flex-col items-center justify-start pt-6 md:pt-10 lg:pt-16 px-4"
+      className="relative min-h-screen flex flex-col items-center justify-start pt-8 md:pt-12 lg:pt-20 px-4 md:px-6 lg:px-8"
       style={{ 
         backgroundImage: "url('/dereinne-hero-section-bg.jpg')", 
-        backgroundSize: '120%', 
-        backgroundPosition: 'center top',
+        backgroundSize: 'cover',  // Exact cover for no-stretch fidelity to screenshot's full-bleed abstracts
+        backgroundPosition: 'left 20% top 10%',  // Offsets left for infinity loops prominence, top for orb alignment—matches the asymmetrical crop
         backgroundRepeat: 'no-repeat'
       }}
     >
-    
-      {/* Optional: Add a semi-transparent overlay for better text readability */}
-      <div className="absolute inset-0 bg-black/30"></div>
+      {/* Subtle overlay preserved for text pop, exactly as bg vibrancy demands */}
+      <div className="absolute inset-0 bg-black/20"></div>
 
-      {/* Main content wrapper */}
-      <div className="relative w-full max-w-7xl mx-auto z-10">
-        
-
-        {/* Hero Text */}
-        <div className="text-center mt-16 md:mt-24 lg:mt-32">
-          
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-sans font-light text-white mt-6 leading-snug tracking-tighter">
+      {/* Centered wrapper, max-w tuned for screenshot's tight content block */}
+      <div className="relative w-full max-w-5xl mx-auto ml-[15%] mr-[5%] z-10 text-center">
+        <div className="mt-24 md:mt-32 lg:mt-40 max-w-3xl mx-auto"> {/* Exact mt scaling for vertical centering in screenshot */}
+          <h1 className="text-5xl md:text-6xl lg:text-7xl font-sans leading-[0.85] tracking-[-0.03em] mb-2 md:mb-6 font-semibold text-white/80"> {/* Tighter leading/tracking for the condensed, premium feel */}
             We are a social-first advertising agency
-          </h2>
-          <p className="mt-4 text-lg text-white opacity-90 max-w-3xl mx-auto px-4 font-sans">
+          </h1>
+          
+          <p className="mt-4 md:mt-8 text-base md:text-lg text-white/90 max-w-xl mx-auto px-2 font-sans font-light leading-relaxed"> {/* Slimmer max-w for exact wrap; font-light for uniform subtlety; no bolding here */}
             Dereinne uses the power of influencers and content creators to drive desire, sales and loyalty for your products whether on their platform or yours.
           </p>
 
-          {/* Contact Sales Button */}
-          <div className="mt-8">
-            <a 
-              href="#contact" 
-              className="inline-block bg-secondary px-6 py-3 text-sm font-medium text-primary-foreground rounded-full border-2 border-transparent transition-all duration-300 hover:bg-secondary/90 hover:border-[#7bba91]/50"
+          {/* Button: Exact green, full white border, pill shape, soft shadow */}
+          <div className="mt-8 md:mt-6 flex justify-center">
+            <Button
+              asChild
+              className="bg-[#7bba91] hover:bg-[#6aa87a] text-white font-medium text-sm md:text-base px-8 py-3 rounded-lg border-2 border-white shadow-[0_2px_4px_rgba(0,0,0,0.1)] transition-all duration-300 no-underline" // Opaque border; reduced shadow intensity for screenshot's gentle lift
             >
-              Contact sales
-            </a>
+              <a href="#contact">Contact sales</a>
+            </Button>
           </div>
         </div>
       </div>
-      
-      {/* 
-      Mobile Phone Image
-      <div className="relative z-10 mt-12">
-        <img 
-          src="/dereinne-phone.png" 
-          alt="Dereinne Mobile App Dashboard Screenshot" 
-          className="w-full max-w-[600px] h-auto shadow-2xl rounded-[3rem] overflow-hidden" 
-        />
-      </div>
-      */}
-      
-
-      
     </section>
   );
 };
