@@ -112,14 +112,14 @@ const Header = () => {
             About
           </a>
           <a 
-            href="#"
+            href="/blog"
             className="text-lg sm:text-xl md:text-2xl text-gray-800 hover:text-gray-600 transition-colors py-2"
             onClick={() => setIsMenuOpen(false)}
           >
             Blog
           </a>
           <a 
-            href="#"
+            href="mailto:meet@dereinne.com"
             className="text-lg sm:text-xl md:text-2xl text-gray-800 hover:text-gray-600 transition-colors py-2"
             onClick={() => setIsMenuOpen(false)}
           >
