@@ -6,9 +6,7 @@ const CreatorMarketingSection = () => {
       {/* Main Heading */}
       <div className="text-center max-w-4xl mx-auto mb-12 md:mb-16">
         <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
-          Creator marketing is what
-          <br className="hidden md:block" />
-          we know how to do best
+          Creator marketing is what {/* <br className="hidden md:block" /> */} we know how to do best
         </h2>
         <p className="text-lg md:text-xl text-white/90 font-light leading-relaxed max-w-3xl mx-auto">
           There are a lot of good influencer marketing agencies out there, but no one does it with the brand-thinking, platform acumen and specialist flair of Dereinne.
@@ -31,7 +29,7 @@ const CreatorMarketingSection = () => {
         </div>
 
         {/* Middle Column: Trending Now - Full Image - more significantly dropped */}
-        <div className="md:col-span-1 translate-y-16">
+        <div className="md:col-span-1 md:translate-y-16">
           <div className="bg-white rounded-3xl  shadow-lg">
             <Image
               src="/creator-mkt2.svg" // Replace with your exact downloaded image filename for the middle trending card
@@ -44,7 +42,7 @@ const CreatorMarketingSection = () => {
         </div>
 
         {/* Active Campaigns Card - Full Image - more significantly dropped */}
-        <div className="md:col-span-1 translate-y-16">
+        <div className="md:col-span-1 md:translate-y-16">
           <div className="bg-white rounded-3xl  shadow-lg">
             <Image
               src="/creator-mkt3.svg" // Replace with your exact downloaded image filename for the top-right campaigns card

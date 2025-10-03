@@ -95,7 +95,7 @@ const IntelligentMarketingSection = () => {
           <img 
             src="/intelligent-marketing-image.png" 
             alt="Intelligent Marketing Dashboard" 
-            className="w-full max-w-2xl h-auto overflow-hidden scale-150 -z-10 mt-16 rounded-xl"
+            className="w-full max-w-2xl h-auto overflow-hidden scale-125 sm:scale-150 -z-10 mt-16 rounded-xl"
           />
         </div>
       </div>

@@ -147,15 +147,14 @@ const WorkWithUsSection = () => {
 
               <div className="mt-4">
                 <div className="text-4xl font-extrabold text-gray-900">{fmt(monthlyRevenue)}</div>
-                <div className="mt-3">
-                  <div className="w-full bg-gray-200 h-2 rounded-lg overflow-hidden">
+                <div className="mt-3 relative">
+                  <div className="w-full bg-gray-200 h-2 rounded-lg overflow-hidden relative">
                     <div className="h-2 bg-emerald-900" style={{ width: `${slider}%` }} />
-                  </div>
-                  {/* small thumb indicator */}
-                  <div className="relative mt-2">
-                    <div className="absolute left-0 right-0 flex" style={{ left: `${slider}%`, transform: 'translateX(-50%)' }}>
-                      <div className="w-4 h-4 bg-emerald-900 rounded-full shadow-md" />
-                    </div>
+                    {/* Thin rectangle thumb indicator extending equally from top and bottom of progress bar */}
+                    <div 
+                      className="absolute w-1 h-8 bg-emerald-900 rounded-sm"
+                      style={{ left: `${slider}%`, top: '50%', transform: 'translateX(-50%) translateY(-50%)' }}
+                    />
                   </div>
                 </div>
               </div>
