@@ -188,7 +188,15 @@ const OurServicesSection = () => {
                       <p className="text-gray-700">{service.body}</p>
                     </CardContent>
                     <CardFooter className="p-0 pt-6">
-                      <Button className={`${index === 1 ? 'bg-black text-yellow-300 hover:opacity-95' : 'bg-yellow-50 text-black border border-yellow-200 hover:bg-yellow-100'} w-full`}>{service.cta}</Button>
+                      <Button 
+                        className={`${index === 1 ? 'bg-black text-yellow-300 hover:opacity-95' : 'bg-yellow-50 text-black border border-yellow-200 hover:bg-yellow-100'} w-full`}
+                        onClick={(e) => {
+                          e.preventDefault();
+                          (window as any).zforms_open_window('https://forms.zohopublic.com/meetdere1/form/DereinneWebsiteForm/formperma/YDDNDdCX0IwAhNthztw0MID4axLJB9Dl6BpRXPmYluQ', 648, 700);
+                        }}
+                      >
+                        {service.cta}
+                      </Button>
                     </CardFooter>
                   </div>
                 </Card>
@@ -198,7 +206,13 @@ const OurServicesSection = () => {
 
           {/* More Services Button - Show on all screens */}
           <div className="mt-8 flex justify-center">
-            <Button className="px-6 py-3 rounded-full bg-black text-yellow-300 hover:opacity-95">
+            <Button 
+              className="px-6 py-3 rounded-full bg-black text-yellow-300 hover:opacity-95"
+              onClick={(e) => {
+                e.preventDefault();
+                (window as any).zforms_open_window('https://forms.zohopublic.com/meetdere1/form/DereinneWebsiteForm/formperma/YDDNDdCX0IwAhNthztw0MID4axLJB9Dl6BpRXPmYluQ', 648, 700);
+              }}
+            >
               More services
             </Button>
           </div>

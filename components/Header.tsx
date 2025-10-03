@@ -6,7 +6,7 @@ const Header = () => {
 
   return (
     <header className="fixed top-0 z-50 w-full h-20 bg-gray-200 text-gray-800 border-b border-gray-300">
-      <div className="container mx-auto px-4 py-3 flex items-center justify-between">
+      <div className="container mx-auto px-4 h-full flex items-center justify-between">
         <div className="flex items-center space-x-2">
           <img
             src="/dereinne-logo-black.svg"
@@ -42,7 +42,13 @@ const Header = () => {
           >
             Contact
           </a>
-          <Button className="bg-[#7bba91]/90 hover:bg-[#6aa87a]/90 text-white border-2 border-white py-2 px-4 rounded-lg shadow-[0_4px_8px_rgba(0,0,0,0.2)]">
+          <Button 
+            className="bg-[#7bba91]/90 hover:bg-[#6aa87a]/90 text-white border-2 border-white py-2 px-4 rounded-lg shadow-[0_4px_8px_rgba(0,0,0,0.2)]"
+            onClick={(e) => {
+              e.preventDefault();
+              (window as any).zforms_open_window('https://forms.zohopublic.com/meetdere1/form/DereinneWebsiteForm/formperma/YDDNDdCX0IwAhNthztw0MID4axLJB9Dl6BpRXPmYluQ', 648, 700);
+            }}
+          >
             Contact sales
           </Button>
         </nav>

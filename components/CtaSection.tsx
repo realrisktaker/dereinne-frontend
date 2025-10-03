@@ -120,7 +120,7 @@ const CtaSection = () => {
 
             {/* Large two-line heading */}
             <h2 className="leading-none font-extrabold text-white">
-              <span className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl">Ready to build brand</span>
+              <span className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl">Build brand</span>
               <span className="block text-5xl sm:text-6xl md:text-7xl lg:text-8xl">love with us</span>
             </h2>
           </div>
@@ -135,11 +135,17 @@ const CtaSection = () => {
         </p>
 
         <div ref={buttonRef} className="mt-10">
-          <Button size="lg" className="bg-white text-[#ff4b6b] hover:opacity-95 px-8 py-3 text-lg">
+          <Button size="lg" className="bg-white text-[#ff4b6b] hover:opacity-95 px-8 py-3 text-lg"
+            onClick={(e) => {
+              e.preventDefault();
+              (window as any).zforms_open_window('https://forms.zohopublic.com/meetdere1/form/DereinneWebsiteForm/formperma/YDDNDdCX0IwAhNthztw0MID4axLJB9Dl6BpRXPmYluQ', 648, 700);
+            }}
+          >
             Contact sales
           </Button>
         </div>
       </div>
+   
     </section>
   );
 };

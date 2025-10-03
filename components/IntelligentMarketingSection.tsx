@@ -76,7 +76,7 @@ const IntelligentMarketingSection = () => {
   );
 
   return (
-    <section ref={sectionRef} className="animate-section bg-white text-primary py-16 pb-40 px-4 sm:px-6 md:px-8 lg:px-16">
+    <section ref={sectionRef} className="animate-section bg-white text-primary py-16 pb-40">
       <div className="container mx-auto px-4">
         <div className="flex flex-col lg:flex-row gap-12 items-center">
           <div className="lg:w-1/2">
@@ -91,11 +91,11 @@ const IntelligentMarketingSection = () => {
           </div>
         </div>
         
-        <div className="mt-16 flex justify-center relative">
+        <div className="mt-16 flex justify-center relative overflow-hidden">
           <img 
             src="/intelligent-marketing-image.png" 
             alt="Intelligent Marketing Dashboard" 
-            className="w-full max-w-2xl h-auto overflow-hidden scale-125 sm:scale-150 -z-10 mt-16 rounded-xl"
+            className="w-full max-w-lg lg:max-w-2xl h-auto max-w-full object-contain rounded-2xl -z-10 mt-16 md:mx-12"
           />
         </div>
       </div>

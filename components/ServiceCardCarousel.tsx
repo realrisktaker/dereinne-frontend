@@ -47,6 +47,10 @@ const ServiceCard = ({ title, body, cta, icon, index }: ServiceCardProps) => {
                 ? "bg-black text-yellow-300 hover:opacity-95"
                 : "bg-yellow-50 text-black border border-yellow-200 hover:bg-yellow-100"
             } w-full`}
+            onClick={(e) => {
+              e.preventDefault();
+              (window as any).zforms_open_window('https://forms.zohopublic.com/meetdere1/form/DereinneWebsiteForm/formperma/YDDNDdCX0IwAhNthztw0MID4axLJB9Dl6BpRXPmYluQ', 648, 700);
+            }}
           >
             {cta}
           </Button>

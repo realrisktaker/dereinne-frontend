@@ -2,7 +2,8 @@ import Image from 'next/image';
 
 const CreatorMarketingSection = () => {
   return (
-    <section className="relative bg-[#991B1B] py-16 md:py-24 px-4 md:px-8 lg:px-16">
+    <section className="relative bg-[#991B1B] py-16 md:py-24">
+      <div className="container mx-auto px-4">
       {/* Main Heading */}
       <div className="text-center max-w-4xl mx-auto mb-12 md:mb-16">
         <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
@@ -32,7 +33,7 @@ const CreatorMarketingSection = () => {
         <div className="md:col-span-1 md:translate-y-16">
           <div className="bg-white rounded-3xl  shadow-lg">
             <Image
-              src="/creator-mkt2.svg" // Replace with your exact downloaded image filename for the middle trending card
+              src="/creator-mkt2.png" // Replace with your exact downloaded image filename for the middle trending card
               alt="Trending Now"
               width={320}
               height={400}
@@ -67,6 +68,7 @@ const CreatorMarketingSection = () => {
           </div>
         </div>
       </div>
+    </div>
     </section>
   );
 };

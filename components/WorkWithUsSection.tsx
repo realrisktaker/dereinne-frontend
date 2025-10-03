@@ -133,11 +133,6 @@ const WorkWithUsSection = () => {
               complexity so you can focus on
               results.
             </p>
-            <div className="mt-8">
-              <a className="inline-flex items-center px-5 py-3 rounded-full bg-emerald-800 text-white text-sm font-medium shadow" href="#contact">
-                Apply now
-              </a>
-            </div>
           </div>
 
           {/* Billing preference card */}
