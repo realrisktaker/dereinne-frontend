@@ -30,10 +30,10 @@ export default function Footer() {
               </p>
 
               <p>
-                <span className="font-medium text-[13px]">Registration Number:</span> 8533832
+                <span className="font-semibold text-[13px]">Registration Number:</span> 8533832
               </p>
               <p>
-                <span className="font-medium text-[13px]">Office:</span> 7 Ibiyinka Olorunbe, Victoria Island, Lagos 101241, Lagos
+                <span className="font-semibold text-[13px]">Office:</span> 7 Ibiyinka Olorunbe, Victoria Island, Lagos 101241, Lagos
               </p>
             </div>
           </div>
