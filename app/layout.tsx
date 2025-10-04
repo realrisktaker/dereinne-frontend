@@ -10,7 +10,7 @@ const ibmPlexSansDevanagari = IBM_Plex_Sans_Devanagari({
 });
 
 export const metadata: Metadata = {
-  title: 'Dereinne - Influencer Marketing Specialist',
+  title: 'Dereinne - Influencer Marketing Agency in Lagos',
   description: 'We are an Influencer Marketing Company, Built for brand owners who see influence as more than hype. Dereinne helps you nurture long-term value for your products using creators and influencers.',
   verification: {
     google: '9xH-1GIfTM7Y9nJFLbRbL-O4dTA81SsBME0AgWoC0yM',

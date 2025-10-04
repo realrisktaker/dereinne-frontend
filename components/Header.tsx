@@ -25,7 +25,7 @@ const Header = () => {
             Home
           </a>
           <a 
-            href="#"
+            href="/about"
             className="hover:text-green-500 transition-colors text-sm sm:text-base"
           >
             About
@@ -105,7 +105,7 @@ const Header = () => {
             Home
           </a>
           <a 
-            href="#"
+            href="/about"
             className="text-lg sm:text-xl md:text-2xl text-gray-800 hover:text-gray-600 transition-colors py-2"
             onClick={() => setIsMenuOpen(false)}
           >

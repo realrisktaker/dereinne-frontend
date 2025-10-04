@@ -57,7 +57,7 @@ export default function Footer() {
                 <Link href="/blog" className="hover:text-secondary cursor-pointer block w-full text-left">Blog</Link>
               </li>
               <li>
-                <Link href="/contact" className="hover:text-secondary cursor-pointer block w-full text-left">Contact</Link>
+                <Link href="meet@dereinne.com" className="hover:text-secondary cursor-pointer block w-full text-left">Contact</Link>
               </li>
             </ul>
           </div>

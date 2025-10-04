@@ -1,24 +1,26 @@
 import React from 'react';
 
-const BlogUnderConstruction = () => {
+const BlogPage = () => {
   return (
-    <div className="bg-primary text-secondary min-h-screen flex flex-col items-center justify-center text-center p-5">
-      <img
-        src="/dereinne-logo-simple.svg" // Assuming this logo exists and is suitable
-        alt="Dereinne Logo"
-        className="h-24 mb-8"
-      />
-      <h1 className="text-5xl font-bold mb-5">
-        Blog Under Construction
-      </h1>
-      <p className="text-lg max-w-2xl leading-relaxed">
-        We're working hard to bring you exciting content. Please check back soon!
-      </p>
-      <p className="text-base mt-8">
-        In the meantime, feel free to explore the rest of our site.
-      </p>
+    <div className="min-h-screen bg-white flex flex-col items-center justify-center p-4">
+      <div className="max-w-md w-full text-center">
+        <div className="mb-8">
+          <img 
+            src="/dereinne-logo-simple.svg" 
+            alt="Dereinne Logo" 
+            className="w-32 h-32 mx-auto"
+          />
+        </div>
+        <h1 className="text-3xl font-bold text-gray-800 mb-4">Dereinne Blog</h1>
+        <p className="text-gray-600 mb-8">
+          We're working hard to bring you an amazing experience. Stay tuned!
+        </p>
+        <div className="bg-gray-100 rounded-lg p-6">
+          <p className="text-gray-700">Coming Soon</p>
+        </div>
+      </div>
     </div>
   );
 };
 
-export default BlogUnderConstruction;
+export default BlogPage;
