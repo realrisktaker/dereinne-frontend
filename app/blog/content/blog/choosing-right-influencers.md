@@ -1,7 +1,7 @@
 ---
 title: "How to Choose the Right Influencers for Your Brand"
 date: "2025-10-04"
-author: "Dereinne Admin"
+author: "Oladele Owodina"
 description: "A comprehensive guide on selecting the perfect influencers for your marketing campaigns."
 ---
 

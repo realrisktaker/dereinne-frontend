@@ -1,7 +1,7 @@
 ---
 title: "Introduction to Influencer Marketing"
 date: "2025-10-04"
-author: "Dereinne Admin"
+author: "Oladele Owodina"
 description: "Learn the basics of influencer marketing and why it's an essential strategy for modern brands."
 ---
 

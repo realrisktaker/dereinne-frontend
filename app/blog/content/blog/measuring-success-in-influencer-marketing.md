@@ -1,7 +1,7 @@
 ---
 title: "Measuring Success in Influencer Marketing"
 date: "2025-10-04"
-author: "Dereinne Admin"
+author: "Oladele Owodina"
 description: "Essential metrics and KPIs to track the success of your influencer marketing campaigns."
 ---
 
