@@ -1,6 +1,18 @@
 import { MetadataRoute } from 'next'
+import { getAllBlogPostIds } from './blog/lib/blog';
 
 export default function sitemap(): MetadataRoute.Sitemap {
+  // Get all blog post IDs
+  const blogPostIds = getAllBlogPostIds();
+  
+  // Convert to sitemap format
+  const blogPosts = blogPostIds.map((postId) => ({
+    url: `https://www.dereinne.com/blog/${postId.params.id}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly' as const,
+    priority: 0.7,
+  }));
+
   return [
     {
       url: 'https://www.dereinne.com',
@@ -14,5 +26,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: 'weekly',
       priority: 0.8,
     },
-  ]
+    ...blogPosts, // Include all blog posts
+  ];
 }
