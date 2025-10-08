@@ -1,7 +1,7 @@
 ---
 title: "From BBNAIJA to Brand Deals: A Guide for the Top 10"
 date: "2025-10-08"
-author: "Dereinne Team"
+author: "Dereinne Admin"
 description: "Congratulations to the BBNAIJA Top 10! Learn how to leverage your newfound fame and find the right representation for your brand journey."
 ---
 
