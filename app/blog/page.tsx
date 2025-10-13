@@ -10,8 +10,8 @@ const formatDate = (dateString: string) => {
   return new Date(dateString).toLocaleDateString(undefined, options);
 };
 
-const BlogPage = () => {
-  const posts = getSortedBlogPosts();
+const BlogPage = async () => {
+  const posts = await getSortedBlogPosts();
 
   return (
     <div className="min-h-screen bg-white flex flex-col">
@@ -28,14 +28,14 @@ const BlogPage = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {posts.map((post) => (
               <Link 
-                href={`/blog/${post.id}`}
+                href={`/blog/${post.slug}`}
                 key={post.id} 
                 className="block bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition-all duration-300 hover:bg-[#7bba91] cursor-pointer group"
               >
                 <div className="p-6">
                   <div className="flex justify-between items-center mb-3">
                     <span className="text-sm font-medium text-[#7bba91] group-hover:text-white transition-colors">{formatDate(post.date)}</span>
-                    <span className="text-sm text-gray-500 group-hover:text-white transition-colors">By {post.author}</span>
+                    <span className="text-sm text-gray-500 group-hover:text-white transition-colors">By {post.author_name}</span>
                   </div>
                   
                   <h2 className="text-xl font-bold text-[#20130d] mb-3 group-hover:text-white">{post.title}</h2>

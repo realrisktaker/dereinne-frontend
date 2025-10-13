@@ -11,18 +11,18 @@ const formatDate = (dateString: string) => {
 
 // Generate static params for dynamic routes
 export async function generateStaticParams() {
-  const paths = getAllBlogPostIds();
+  const paths = await getAllBlogPostIds();
   return paths;
 }
 
 interface BlogPostPageProps {
   params: {
-    id: string;
+    slug: string;
   };
 }
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
-  const post = await getBlogPostData(params.id);
+  const post = await getBlogPostData(params.slug);
 
   if (!post) {
     notFound();
@@ -40,7 +40,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                   {formatDate(post.date)}
                 </span>
                 <span className="text-sm font-medium px-3 py-1 rounded-full bg-gray-100 text-gray-600">
-                  By {post.author}
+                  By {post.author_name}
                 </span>
               </div>
               
@@ -58,7 +58,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
                 <div>
                   <h3 className="text-lg font-semibold text-[#20130d]">About the Author</h3>
-                  <p className="text-gray-600">{post.author}</p>
+                  <p className="text-gray-600">{post.author_name}</p>
                 </div>
                 
                 <a 
@@ -69,6 +69,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 </a>
               </div>
             </footer>
+            
+            {/* Dereinne footer */}
+            <div className="mt-12 pt-6 border-t border-gray-200">
+              <div className="text-center py-4">
+                <p className="text-gray-600">
+                  <a href="https://dereinne.com" className="text-[#7bba91] hover:underline">Dereinne</a> - Creator Marketing. Without the bullshit.
+                </p>
+              </div>
+            </div>
           </article>
         </div>
       </main>
