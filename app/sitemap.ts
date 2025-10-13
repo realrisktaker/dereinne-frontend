@@ -1,9 +1,9 @@
 import { MetadataRoute } from 'next'
 import { getAllBlogPostIds } from './blog/lib/blog';
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  // Get all blog post IDs
-  const blogPostIds = getAllBlogPostIds();
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  // Get all blog post IDs (async function)
+  const blogPostIds = await getAllBlogPostIds();
   
   // Convert to sitemap format
   const blogPosts = blogPostIds.map((postId) => ({

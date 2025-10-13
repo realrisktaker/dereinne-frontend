@@ -1,6 +1,8 @@
 // API service for blog posts
 const API_BASE_URL = 'https://api.dereinne.com';
 
+import { markdownToHtml } from './markdown';
+
 export interface BlogPost {
   id: number;
   title: string;
@@ -41,16 +43,22 @@ export async function fetchBlogPosts(): Promise<BlogPost[]> {
     
     const data: BlogPostResponse[] = await response.json();
     
-    // Transform the API response to match our expected format
-    return data.map(post => ({
-      id: post.id,
-      title: post.title,
-      date: post.date,
-      description: post.description,
-      content: post.content,
-      author_name: post.author_name,
-      slug: post.slug || generateSlug(post.title),
-    }));
+    // Transform the API response and process markdown to HTML
+    const processedPosts = [];
+    for (const post of data) {
+      const htmlContent = await markdownToHtml(post.content);
+      processedPosts.push({
+        id: post.id,
+        title: post.title,
+        date: post.date,
+        description: post.description,
+        content: htmlContent,
+        author_name: post.author_name,
+        slug: post.slug || generateSlug(post.title),
+      });
+    }
+    
+    return processedPosts;
   } catch (error) {
     console.error('Error fetching blog posts:', error);
     // Return empty array in case of error, but you might want to handle this differently
@@ -71,12 +79,15 @@ export async function fetchBlogPostById(id: number): Promise<BlogPost | null> {
     
     const data: BlogPostResponse = await response.json();
     
+    // Process markdown to HTML
+    const htmlContent = await markdownToHtml(data.content);
+    
     return {
       id: data.id,
       title: data.title,
       date: data.date,
       description: data.description,
-      content: data.content,
+      content: htmlContent,
       author_name: data.author_name,
       slug: data.slug || generateSlug(data.title),
     };

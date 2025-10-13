@@ -34,8 +34,9 @@ export async function getAllBlogPostIds(): Promise<{ params: { id: string } }[]>
 
 export async function getBlogPostData(slug: string): Promise<BlogPost | null> {
   try {
-    // First, we need to get all blog posts to find the one with the matching slug
+    // Get all blog posts
     const posts = await fetchBlogPosts();
+    // Find the post with the matching slug
     const post = posts.find(p => p.slug === slug);
     
     if (!post) {
