@@ -35,7 +35,7 @@ function generateSlug(title: string): string {
 
 export async function fetchBlogPosts(): Promise<BlogPost[]> {
   try {
-    const response = await fetch(`${API_BASE_URL}/api/dashboard/blog-posts/`);
+    const response = await fetch(`${API_BASE_URL}/api/dashboard/blog-posts/?format=json`);
     
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
@@ -68,7 +68,7 @@ export async function fetchBlogPosts(): Promise<BlogPost[]> {
 
 export async function fetchBlogPostById(id: number): Promise<BlogPost | null> {
   try {
-    const response = await fetch(`${API_BASE_URL}/api/dashboard/blog-posts/${id}/`);
+    const response = await fetch(`${API_BASE_URL}/api/dashboard/blog-posts/${id}/?format=json`);
     
     if (!response.ok) {
       if (response.status === 404) {

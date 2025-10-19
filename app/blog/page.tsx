@@ -4,6 +4,8 @@ import { getSortedBlogPosts } from './lib/blog';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
+export const revalidate = 1800; // Revalidate every 30 minutes (1800 seconds)
+
 // Format date helper function
 const formatDate = (dateString: string) => {
   const options: Intl.DateTimeFormatOptions = { year: 'numeric', month: 'long', day: 'numeric' };
