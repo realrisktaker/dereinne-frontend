@@ -40,6 +40,7 @@ export async function getBlogPostData(slug: string): Promise<BlogPost | null> {
     const post = posts.find(p => p.slug === slug);
     
     if (!post) {
+      console.log(`Blog post with slug ${slug} not found. Available slugs:`, posts.map(p => p.slug));
       return null;
     }
     

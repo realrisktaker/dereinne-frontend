@@ -1,5 +1,5 @@
 // API service for blog posts
-const API_BASE_URL = 'https://api.dereinne.com';
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_BASE_URL || 'https://api.dereinne.com';
 
 import { markdownToHtml } from './markdown';
 
@@ -35,7 +35,13 @@ function generateSlug(title: string): string {
 
 export async function fetchBlogPosts(): Promise<BlogPost[]> {
   try {
-    const response = await fetch(`${API_BASE_URL}/api/dashboard/blog-posts/?format=json`);
+    const response = await fetch(`${API_BASE_URL}/api/dashboard/blog-posts/?format=json`, {
+      headers: {
+        'Cache-Control': 'no-store', // Avoid Next.js caching for this request
+      },
+      // Adding a timeout approach using AbortController
+      signal: AbortSignal.timeout(10000) // 10 second timeout
+    });
     
     if (!response.ok) {
       throw new Error(`HTTP error! status: ${response.status}`);
