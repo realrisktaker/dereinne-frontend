@@ -1,10 +1,10 @@
 import React from 'react';
 import Link from 'next/link';
-import { getSortedBlogPosts } from './lib/blog';
+import { getMediumArticles } from '@/lib/blog-medium';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
-export const revalidate = 1800; // Revalidate every 30 minutes (1800 seconds)
+export const revalidate = 600; // Revalidate every 10 minutes (600 seconds)
 
 // Format date helper function
 const formatDate = (dateString: string) => {
@@ -12,12 +12,19 @@ const formatDate = (dateString: string) => {
   return new Date(dateString).toLocaleDateString(undefined, options);
 };
 
+// Helper to create a snippet from HTML content
+const createSnippet = (htmlContent: string, maxLength = 150) => {
+  const stripped = htmlContent.replace(/<[^>]+>/g, ''); // Basic HTML stripping
+  const decoded = stripped.replace(/&nbsp;/g, ' ').replace(/&[a-zA-Z0-9]+;/g, ''); // Handle common entities
+  return decoded.length > maxLength ? `${decoded.substring(0, maxLength)}...` : decoded;
+};
+
 const BlogPage = async () => {
   let posts = [];
   let error = null;
 
   try {
-    posts = await getSortedBlogPosts();
+    posts = await getMediumArticles();
   } catch (err) {
     console.error('Error fetching blog posts:', err);
     error = err instanceof Error ? err.message : 'Unknown error';
@@ -46,18 +53,18 @@ const BlogPage = async () => {
                 {posts.map((post) => (
                   <Link 
                     href={`/blog/${post.slug}`}
-                    key={post.id} 
+                    key={post.slug} 
                     className="block bg-white rounded-xl shadow-lg overflow-hidden border border-gray-200 hover:shadow-xl transition-all duration-300 hover:bg-[#7bba91] cursor-pointer group"
                   >
                     <div className="p-6">
                       <div className="flex justify-between items-center mb-3">
-                        <span className="text-sm font-medium text-[#7bba91] group-hover:text-white transition-colors">{formatDate(post.date)}</span>
-                        <span className="text-sm text-gray-500 group-hover:text-white transition-colors">By {post.author_name}</span>
+                        <span className="text-sm font-medium text-[#7bba91] group-hover:text-white transition-colors">{formatDate(post.pubDate)}</span>
+                        <span className="text-sm text-gray-500 group-hover:text-white transition-colors">By {post.creator}</span>
                       </div>
                       
                       <h2 className="text-xl font-bold text-[#20130d] mb-3 group-hover:text-white">{post.title}</h2>
                       
-                      <p className="text-gray-600 mb-4 line-clamp-3 group-hover:text-white">{post.description}</p>
+                      <p className="text-gray-600 mb-4 line-clamp-3 group-hover:text-white">{createSnippet(post.content)}</p>
                       
                       <div className="inline-flex items-center text-[#7bba91] font-medium group-hover:text-white transition-colors">
                         Read more

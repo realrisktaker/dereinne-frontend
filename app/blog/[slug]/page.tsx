@@ -1,10 +1,9 @@
-
 import { notFound } from 'next/navigation';
-import { getBlogPostData, getAllBlogPostIds } from '../lib/blog';
+import { getMediumArticleBySlug, getAllMediumArticleSlugs } from '@/lib/blog-medium';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
-export const revalidate = 1800; // Revalidate every 30 minutes (1800 seconds)
+export const revalidate = 600; // Revalidate every 10 minutes (600 seconds)
 
 // Format date helper function
 const formatDate = (dateString: string) => {
@@ -14,7 +13,7 @@ const formatDate = (dateString: string) => {
 
 // Generate static params for dynamic routes
 export async function generateStaticParams() {
-  const paths = await getAllBlogPostIds();
+  const paths = await getAllMediumArticleSlugs();
   return paths;
 }
 
@@ -25,7 +24,7 @@ interface BlogPostPageProps {
 }
 
 export default async function BlogPostPage({ params }: BlogPostPageProps) {
-  const post = await getBlogPostData(params.slug);
+  const post = await getMediumArticleBySlug(params.slug);
 
   if (!post) {
     notFound();
@@ -40,16 +39,15 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             <header className="mb-8 border-b border-gray-200 pb-6">
               <div className="flex flex-wrap items-center gap-4 mb-4">
                 <span className="text-sm font-medium px-3 py-1 rounded-full bg-[#7bba91]/10 text-[#7bba91]">
-                  {formatDate(post.date)}
+                  {formatDate(post.pubDate)}
                 </span>
                 <span className="text-sm font-medium px-3 py-1 rounded-full bg-gray-100 text-gray-600">
-                  By {post.author_name}
+                  By {post.creator}
                 </span>
               </div>
               
               <h1 className="text-3xl md:text-4xl font-bold text-[#20130d] mb-4">{post.title}</h1>
               
-              <p className="text-lg text-gray-600">{post.description}</p>
             </header>
 
             <div 
@@ -61,7 +59,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
               <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
                 <div>
                   <h3 className="text-lg font-semibold text-[#20130d]">About the Author</h3>
-                  <p className="text-gray-600">{post.author_name}</p>
+                  <p className="text-gray-600">{post.creator}</p>
                 </div>
                 
                 <a 
